@@ -1,0 +1,26 @@
+{
+  "YUYA": {
+    "attribute_code": "ulta_color_yuya",
+    "label": "ULTA Color YUYA"
+  },
+  "LIP SMACKERS": {
+    "attribute_code": "ulta_color_lip_smackers",
+    "label": "ULTA Color LIP SMACKERS"
+  },
+  "EVIE": {
+    "attribute_code": "ulta_color_evie",
+    "label": "ULTA Color EVIE"
+  },
+  "Labello": {
+    "attribute_code": "ulta_color_labello",
+    "label": "ULTA Color LABELLO"
+  },
+  "MAC Cosmetics": {
+    "attribute_code": "ulta_color_mac_cosmetics",
+    "label": "ULTA COLOR MAC COSMETICS"
+  },
+  "L.A. Girl": {
+    "attribute_code": "ulta_color_la_girl",
+    "label": "ULTA Color LA GIRL"
+  }
+}
