@@ -12,6 +12,7 @@ property_mapping={
     "product_type":"",
     "categories":"",
     "product_websites":"",
+    "description":"Short Web Copy ",
     "short_description":"Short Web Copy ",
     "categories":"",
     "ulta_beneficios_description":"",
@@ -44,7 +45,7 @@ property_mapping={
     "small_image_label":"",
     "thumbnail_image":"",
     "thumbnail_image_label":"",
-    "qty":"",
+    "qty":"Stock",
     "is_in_stock":"",
     "additional_images":"",
     "additional_image_labels":"",
@@ -92,11 +93,14 @@ property_mapping={
     "upsell_position":"",
     "Variant Type":"Variant Type",
     "Variant SKU Attribute Value":"Variant SKU Attribute Value",
-    "FUNCTIONAL NAME":"FUNCTIONAL NAME"
+    "FUNCTIONAL NAME":"FUNCTIONAL NAME",
+    "Tipo de producto":"Tipo de producto"
+
+
 }
 
 attributes_sets = [
-    "Beauty Tech",
+    "Tech que transforma",
     "Cuidado Corporal",
     "Cuidado De La Piel",
     "Cuidado Del Cabello",
@@ -128,9 +132,11 @@ pdp_description_fields_mapping_m033_adobe={
     "Características":"ulta_caracteristicas_description",
     "Caracteristicas":"ulta_caracteristicas_description",
     "Features":"ulta_caracteristicas_description",
+    "Feautures":"ulta_caracteristicas_description",
 
     "Ingredientes Clave":"ulta_ingredientes_clave_description",
     "Ingredientes clave":"ulta_ingredientes_clave_description",
+    "Ingredientes":"ulta_ingredientes_clave_description",
     "Key Ingredients":"ulta_ingredientes_clave_description",
     "Key ingredients":"ulta_ingredientes_clave_description",
 
@@ -151,9 +157,11 @@ pdp_description_fields_mapping_m033_adobe={
 
     "Familia Olfativa":"ulta_familia_olfativa_description",
     "Fragrance Family":"ulta_familia_olfativa_description",
+    "Fragrance family":"ulta_familia_olfativa_description",
 
     "Tipo de Fragancia":"ulta_tipo_fragancia_description",
     "Familia de fragancia":"ulta_tipo_fragancia_description",
+    "Familia de Fragancia":"ulta_tipo_fragancia_description",
     "Scent Type":"ulta_tipo_fragancia_description",
 
     "Notas Principales":"ulta_notas_principales_description",

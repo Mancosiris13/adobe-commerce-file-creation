@@ -1,0 +1,4 @@
+# Excel y CSV
+*.xls*
+*.csv*
+.DS_Store*

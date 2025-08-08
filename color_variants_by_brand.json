@@ -1,5 +1,5 @@
 {
-  "YUYA": {
+  "Yuya": {
     "attribute_code": "ulta_color_yuya",
     "label": "ULTA Color YUYA"
   },
@@ -22,5 +22,61 @@
   "L.A. Girl": {
     "attribute_code": "ulta_color_la_girl",
     "label": "ULTA Color LA GIRL"
+  },
+  "Lip Smacker": {
+    "attribute_code": "ulta_color_lip_smackers",
+    "label": "ULTA Color LIP SMACKERS"
+  },
+  "NYX": {
+    "attribute_code": "ulta_color_nyx",
+    "label": "ULTA COLOR NYX"
+  },
+  "Wella": {
+    "attribute_code": "ulta_color_wella",
+    "label": "ULTA COLOR WELLA"
+  },
+  "Schwarzkopf Professional": {
+    "attribute_code": "ulta_color_schwarzkopf_professional",
+    "label": "ULTA COLOR SCHWARZKOPF PROFESSIONAL"
+  },
+  "Revlon": {
+    "attribute_code": "ulta_color_revlon",
+    "label": "ULTA COLOR REVLON"
+  },
+  "Kitsch": {
+    "attribute_code": "ulta_color_kitsch",
+    "label": "ULTA COLOR KITSCH"
+  },
+  "L'Oréal": {
+    "attribute_code": "ulta_color_loreal",
+    "label": "ULTA COLOR LOREAL"
+  },
+  "Maybelline": {
+    "attribute_code": "ulta_color_maybelline",
+    "label": "ULTA COLOR MAYBELLINE"
+  },
+  "Shiseido": {
+    "attribute_code": "ulta_color_shiseido",
+    "label": "ULTA COLOR SHISEIDO"
+  },
+  "Yves Saint Laurent": {
+    "attribute_code": "ulta_color_ysl_beauty",
+    "label": "ULTA COLOR YSL BEAUTY"
+  },
+  "Clinique": {
+    "attribute_code": "ulta_color_clinique",
+    "label": "ULTA COLOR CLINIQUE"
+  },
+  "BISSÚ": {
+    "attribute_code": "ulta_color_bissu",
+    "label": "ULTA COLOR BISSU"
+  },
+  "NARS": {
+    "attribute_code": "ulta_color_nars",
+    "label": "ULTA COLOR NARS"
+  },
+  "Bumble and bumble": {
+    "attribute_code": "ulta_color_bumble_and_bumble",
+    "label": "ULTA COLOR BUMBLE AND BUMBLE"
   }
 }
